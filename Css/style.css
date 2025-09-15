@@ -1,0 +1,108 @@
+body
+{
+    background-color: rgb(30, 32, 43);
+}
+
+.navbar.navbar-expand-lg{
+    background-color: #1E202B;
+}
+
+.navbar .nav-logo,.navbar-nav a{
+    
+    color:white !important;
+}
+.navbar .img-logo{
+     width: 70px;
+    height: 40px;
+}
+ .nav-link {
+    padding: 6px;
+    border: 1px solid transparent;
+    border-radius: 30px;
+    transition: all 0.4s ease;
+    color:#009ad8;
+  }
+
+ .nav-link.active,
+  .nav-link:hover {
+    border-color: #009ad8;
+    color:#009ad8;
+
+  }
+
+
+.title-logo h3{
+     padding-left: 12px;
+    font-size: 18px; 
+    text-align: center;
+}
+.title-logo small{
+    color:#676769;
+    font-size: 12px;
+    padding-bottom: 15px;
+    margin-left: 10px;
+}
+.weather{
+    background-image: url(../imges/imgi_7_banner.png);
+    background-repeat: no-repeat;
+}
+#today-condition{
+     color:#009ad8;
+      font-size: 12px;
+}
+.tex-color{
+     color:#009ad8;
+}
+.color-back{
+     background-color: rgba(30, 32, 43, 0.905);
+}
+.color{
+    background-color:#262936d1;
+}
+
+.icon{
+    height: 45px;
+    width: 45px;
+    border-radius: 50%;
+    background-color: #1E202B;
+    font-size: 25px;
+}
+.icon:hover{
+    background-color:#009ad8 ;
+    color: white;
+}
+.icon:hover i{
+    color: white;
+}
+footer{
+     background-color:#262936;
+     padding-bottom: 0%;
+}
+.footer{
+    padding-top: 4rem;
+     background-color:#262936;
+}
+.inner .footer img{
+    width: 25px;
+    height: 25px;
+    
+}
+.inner .footer p{
+    font-size: 12px;
+    margin-top: 5px;
+}
+input{
+     outline: none;
+    border: none;
+    box-shadow: none;
+}
+.main-text{
+    color: rgb(191, 193, 200);
+}
+.footer-righ{
+    padding-top: 0;
+    margin-left: 8rem;
+}
+.footer-content button{
+    
+}
